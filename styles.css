@@ -108,3 +108,15 @@ h1{font-size:25px;color:#1d3254}.subtitle{font-size:15px;margin:4px 0}
  .westside-identity .profile-top{padding:13px 9px 12px;gap:9px}
  .westside-identity .avatar{width:85px;height:85px}
 }
+
+/* Aligned business profile headings: avatars overlap cover, names stay below it. */
+.westside-identity{margin-top:-37px;position:relative}
+.lakeview-identity .profile-top,
+.westside-identity .profile-top{align-items:flex-start}
+.lakeview-identity .profile-top>div:last-child,
+.westside-identity .profile-top>div:last-child{margin-top:35px;padding-bottom:0}
+@media(max-width:420px){
+ .westside-identity{margin-top:-37px}
+ .lakeview-identity .profile-top>div:last-child,
+ .westside-identity .profile-top>div:last-child{margin-top:35px}
+}
