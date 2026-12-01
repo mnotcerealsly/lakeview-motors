@@ -88,7 +88,7 @@ h1{font-size:25px;color:#1d3254}.subtitle{font-size:15px;margin:4px 0}
 @media(max-width:520px){
  .admin-wrap .editor-shell{min-height:calc(100dvh - 135px);padding:12px 8px 0}
  .admin-wrap .editor-board{min-height:175px}
- .admin-wrap .keyboard{position:sticky;bottom:0;z-index:2;margin-top:auto;width:calc(100% + 16px);max-width:none;align-self:center;padding:7px 4px max(10px,env(safe-area-inset-bottom));}
+ .admin-wrap .keyboard{position:sticky;bottom:0;z-index:2;margin-top:auto;margin-left:-8px;margin-right:-8px;width:calc(100% + 16px);max-width:none;align-self:stretch;padding:7px 4px max(10px,env(safe-area-inset-bottom));}
  .admin-wrap .keyboard .key{height:41px;font-size:18px}
  .admin-wrap .keyboard .key.special{font-size:15px}
  .admin-wrap .keyboard .phone-row-4 .key{height:40px}
