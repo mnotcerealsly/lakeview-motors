@@ -30,7 +30,7 @@ window.SITE_DATA = {
       {author:"dan",text:"차량별 사진과 정보는 정리되는 대로 추가하겠습니다."}
     ]}
   ],
-  keyboard:{danOpening:"차량에 관한 문의만 받습니다.",ezJoke:"싱글 29세. 인연 찾는 중",danFix:"차량에 관한 문의만 받습니다.",ezAdd:" 지금은요.",final:"차량에 관한 문의만 받습니다."},
+  keyboard:{danOpening:"차량에 관한 문의만 받습니다.",ezJoke:"싱글 29세. 인연 찾는 중😘",danFix:"차량에 관한 문의만 받습니다.",ezAdd:" 지금은요.",final:"차량에 관한 문의만 받습니다."},
   colors:{blue:"#3b5998"},
   photos:["입고 차량","작업장","정비 공구","차량 내부","매장 앞"]
 };
