@@ -120,3 +120,17 @@ h1{font-size:25px;color:#1d3254}.subtitle{font-size:15px;margin:4px 0}
  .lakeview-identity .profile-top>div:last-child,
  .westside-identity .profile-top>div:last-child{margin-top:35px}
 }
+
+/* Local GitHub-hosted profile, cover and notification images. */
+.lakeview-cover{
+ background-image:url("lakiviewmotors_cover.png");
+ background-position:center;
+ background-size:cover;
+ background-repeat:no-repeat;
+}
+.fake-notice .top-icon{
+ display:block;
+ width:100%;
+ height:100%;
+ object-fit:contain;
+}
