@@ -1,7 +1,7 @@
 /* 이 파일은 로컬 편집기에서 생성할 수 있어요. */
 window.SITE_DATA = {
   brand:"facelook",
-  lakeview:{name:"Lakeview Motors",category:"중고차 딜러십 · Erie, Pennsylvania",about:"차량 판매 및 구매 상담은 레이크뷰 모터스로 문의해 주세요.",phone:"연락처 미정",hours:"영업시간 미정"},
+  lakeview:{name:"Lakeview Motors",category:"중고차 딜러십 · 이리, 펜실베이니아주",about:"차량 판매 및 구매 상담은 레이크뷰 모터스로 문의해 주세요.",phone:"(814) 555-0195",hours:"월–금 09:00–18:00 · 토 10:00–16:00 · 일 휴무"},
   westside:{name:"Westside Auto Repair",category:"자동차 정비 · Erie, Pennsylvania",about:"자동차 점검과 정비 문의를 받습니다. 사장님이 댓글을 더 자주 확인하는 것 같지만요.",phone:"연락처 미정"},
   dan:{name:"Dan",bio:"개인 소개 준비 중.",about:"댄의 상세 프로필과 일상 게시물이 들어갈 자리입니다."},
   // 1차 예시 게시물. 최신순으로 보이도록 사이트에서 역순 렌더링함.
